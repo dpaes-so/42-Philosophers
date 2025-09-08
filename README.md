@@ -1,5 +1,6 @@
 # 42-Philosophers
 I never thought philosophy would be so deadly
+
 A simulation of the Dining Philosophers problem using threads and mutexes in C.
 ## 🔨 Features
 - Mutexes prevent race conditions  
